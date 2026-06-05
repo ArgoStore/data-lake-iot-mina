@@ -1,0 +1,17 @@
+# Ignorar entornos virtuales de Python
+venv/
+.venv/
+env/
+
+# Ignorar archivos temporales y caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# CRUCIAL: Ignorar los archivos de datos y la base de datos local
+data_lake/
+
+# Ignorar configuraciones locales de VS Code
+.vscode/
